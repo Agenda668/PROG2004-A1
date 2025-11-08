@@ -1,0 +1,21 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# IDE
+.idea/
+*.iml
+*.iws
+
+# Build
+target/
+build/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
